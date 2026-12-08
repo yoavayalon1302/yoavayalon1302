@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Yoav Ayalon</title><desc id="desc">Data architecture, engineering and systems thinking. Abstract data flow from distributed nodes to structured layers.</desc>
+<defs>
+ <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101C30"/><stop offset="1" stop-color="#07101F"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#48E2CC"/><stop offset="1" stop-color="#5395FC"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#55718E" stroke-opacity=".11"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#bg)" stroke="#31445C"/>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#grid)"/>
+<path d="M36 40H115" stroke="#48E2CC" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="38" y="75" font-size="16" letter-spacing="3" fill="#73DCD1" font-weight="bold">DESIGN • BUILD • SCALE</text>
+ <text x="34" y="151" font-size="69" font-weight="bold" letter-spacing="-2" fill="#F0F6FC">Yoav Ayalon</text>
+ <text x="38" y="192" font-size="23" fill="#B5C9E0">Data Architecture / Data Engineering / Systems Thinking</text>
+ <text x="38" y="231" font-size="17" fill="#9DAFC5">Turning complexity into clarity.</text>
+ <rect x="38" y="259" width="176" height="34" rx="7" fill="#153445" stroke="#367C80"/>
+ <text x="126" y="281" text-anchor="middle" fill="#8DEBDD" font-size="13" font-weight="bold" letter-spacing="1">15+ YEARS IN DATA</text>
+</g>
+<g fill="none" stroke="#426B89" stroke-width="1.8">
+ <path d="M805 66H840L905 126M805 112H856L905 126M805 159H856L905 160M805 206H856L905 194M805 252H840L905 194"/>
+ <path d="M958 126H1002L1030 86M958 160H1030M958 194H1002L1030 234"/>
+</g>
+<g fill="#0B2033" stroke="#66C8C4" stroke-width="2">
+ <circle cx="800" cy="66" r="6"/><circle cx="800" cy="112" r="6"/><circle cx="800" cy="159" r="6"/><circle cx="800" cy="206" r="6"/><circle cx="800" cy="252" r="6"/>
+</g>
+<g fill="#122D45" stroke="url(#line)" stroke-width="1.6"><rect x="905" y="108" width="53" height="36" rx="5"/><rect x="905" y="142" width="53" height="36" rx="5"/><rect x="905" y="176" width="53" height="36" rx="5"/></g>
+<g fill="#56D7D1"><circle cx="918" cy="126" r="2.5"/><circle cx="918" cy="160" r="2.5"/><circle cx="918" cy="194" r="2.5"/></g>
+<g fill="#102B42" stroke="#4D9CD9" stroke-width="1.4"><rect x="1030" y="66" width="118" height="40" rx="6"/><rect x="1030" y="140" width="118" height="40" rx="6"/><rect x="1030" y="214" width="118" height="40" rx="6"/></g>
+<g fill="#BCD8E8" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1" text-anchor="middle"><text x="1089" y="91">INGEST</text><text x="1089" y="165">MODEL</text><text x="1089" y="239">SERVE</text></g>
+</svg>
